@@ -7,23 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>he</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:56:53 +0000</lastBuildDate>
-    <item>
-      <title>בחירות גורליות בספרד: רה"מ האנטי-ישראלי "לא מדמיין הפסד", גם מנהיג הימין טוען ל"טבח בעזה"</title>
-      <link>https://www.ynet.co.il/news/article/s1oibsyyqg</link>
-      <description>&lt;a href="https://www.ynet.co.il/news/article/s1oibsyyqg"&gt;Read article on Ynet&lt;/a&gt;</description>
-      <guid isPermaLink="false">https://www.ynet.co.il/news/article/s1oibsyyqg</guid>
-      <pubDate>Sat, 05 Dec 2026 03:56:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>"הם בפאניקה": השפל ההיסטורי החדש באיראן הנצורה</title>
-      <link>https://www.ynet.co.il/news/article/bycjkkkk7g</link>
-      <guid isPermaLink="false">https://www.ynet.co.il/news/article/bycjkkkk7g</guid>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 12:45:55 +0000</lastBuildDate>
     <item>
       <title>מיעד לתקיפות לזירת השקעות: המהפך בשדות תעופה בסוריה</title>
       <link>https://www.ynet.co.il/news/article/sytlwvfyqx</link>
+      <description>&lt;a href="https://www.ynet.co.il/news/article/sytlwvfyqx"&gt;Read article on Ynet&lt;/a&gt;</description>
       <guid isPermaLink="false">https://www.ynet.co.il/news/article/sytlwvfyqx</guid>
+      <pubDate>Sat, 05 Dec 2026 12:45:55 +0000</pubDate>
     </item>
     <item>
       <title>במשאל עם, אחרי כ-200 שנות ניטרליות: שווייץ מקלה את ההגבלות על ייצוא נשק</title>
@@ -201,7 +191,7 @@
       <guid isPermaLink="false">https://www.ynet.co.il/news/article/skvn0ulx7g</guid>
     </item>
     <item>
-      <title>דיווח: איראן הפילה מטוס F-16 אמריקני ליד הורמוז, סירה רובוטית חילצה את הטייס</title>
+      <title>הערכה בפנטגון: איראן הפילה מטוס קרב מעל הורמוז - ה"תיעוד" ותגובת טראמפ</title>
       <link>https://www.ynet.co.il/news/article/r1hgt6egmx</link>
       <guid isPermaLink="false">https://www.ynet.co.il/news/article/r1hgt6egmx</guid>
     </item>
@@ -211,9 +201,14 @@
       <guid isPermaLink="false">https://www.ynet.co.il/news/article/byyzk5xeqg</guid>
     </item>
     <item>
-      <title>דאגה בישראל ממסמך ההבנות המתגבש: "אם נכנסת למו"מ - הפסדת"</title>
-      <link>https://www.ynet.co.il/news/article/bym3gvkxge</link>
-      <guid isPermaLink="false">https://www.ynet.co.il/news/article/bym3gvkxge</guid>
+      <title>טראמפ מינה את השגריר באו"ם לדובר הבית הלבן: "אין ספק שיהיה מצוין"</title>
+      <link>https://www.ynet.co.il/news/article/s1iumfzlme</link>
+      <guid isPermaLink="false">https://www.ynet.co.il/news/article/s1iumfzlme</guid>
+    </item>
+    <item>
+      <title>העתירה האחרונה נדחתה: המחבל ממוצא פלסטיני יועמד מול כיתת יורים</title>
+      <link>https://www.ynet.co.il/news/article/bjofvb11e7e</link>
+      <guid isPermaLink="false">https://www.ynet.co.il/news/article/bjofvb11e7e</guid>
     </item>
     <item>
       <title>צוות סוכני מוסד אומן בישראל וחזר לשגרת חייו באיראן. עד שהתבקש לשגר טיל | גילויים חדשים</title>
@@ -409,6 +404,11 @@
       <title>"היו חידונים בקוקפיט בדרך מאיראן": ביקור בבסיס שממנו אולי תצא התקיפה הבאה</title>
       <link>https://www.ynet.co.il/news/article/yokra14970166</link>
       <guid isPermaLink="false">https://www.ynet.co.il/news/article/yokra14970166</guid>
+    </item>
+    <item>
+      <title>דחיית התקיפה באיראן תשפר את הסיכויים להצלחתה</title>
+      <link>https://www.ynet.co.il/news/article/sy0n40cy7g</link>
+      <guid isPermaLink="false">https://www.ynet.co.il/news/article/sy0n40cy7g</guid>
     </item>
   </channel>
 </rss>
